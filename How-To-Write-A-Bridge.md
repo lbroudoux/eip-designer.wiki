@@ -2,6 +2,8 @@ This page describes how to write a new designer bridge. "Designer Bridge" allows
 
 ## Create a new plugin
 
+Let just start with a new base Eclipse plugin! Nothing special here, just be sure to reference the `com.github.lbroudoux.dsl.eip` and the `com.github.lbroudoux.dsl.eip.bridge.core` into your dependencies.
+
 ## Write a PropertyTester
 
 [Optional] 
