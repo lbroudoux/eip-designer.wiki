@@ -40,7 +40,7 @@ Beyond the set of base EI Patterns, we found interesting to introduced other con
 
 | Concept       | Symbol        | Description and properties  |
 | ------------- | ------------- | ------------ |
-| Service Reference   |![Service Reference](https://raw.githubusercontent.com/lbroudoux/eip-designer/master/plugins/com.github.lbroudoux.dsl.eip.edit/icons/full/obj16/ServiceReference.gif)   | Reference  of an external service that may be used as an external message recipient or as a data provider for enrichment.
+| Service Reference   |![Service Reference](https://raw.githubusercontent.com/lbroudoux/eip-designer/master/plugins/com.github.lbroudoux.dsl.eip.edit/icons/full/obj16/ServiceRef.gif)   | Reference  of an external service that may be used as an external message recipient or as a data provider for enrichment.
 | Service Invocation   |![Service Invocation](https://raw.githubusercontent.com/lbroudoux/eip-designer/master/plugins/com.github.lbroudoux.dsl.eip.edit/icons/full/obj16/ServiceInvocation.gif)   | Specify the usage of a Service Reference from a route Endpoint. Properties such as `Context` or `OperationName` allows you to specify the nature of service invocation.
 
 
