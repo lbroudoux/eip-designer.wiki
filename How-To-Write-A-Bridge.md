@@ -25,7 +25,7 @@ First declare a new `propertyTester` extension into you plugin `plugin.xml` file
 ```
 In the above sample, I made the assumptions that workspace element is also a Sirius diagram element (see `org.eclipse.sirius.diagram.ui.edit.api.part.IDiagramElementEditPart`) but you may replace this type with your own choice. It may be a non graphical workspace element too!
 
-Now, just write the `IsATargetServiceTester` java class has an extension of `org.eclipse.core.expressions.PropertyTester` like this:
+Now, just write the `IsATargetServiceTester` Java class has an extension of `org.eclipse.core.expressions.PropertyTester` like this:
 
 ```java
 @Override
@@ -44,7 +44,7 @@ public boolean test(Object receiver, String property, Object[] args, Object expe
 
 ## Write the ActionHandler
 
-Extends `com.github.lbroudoux.dsl.eip.bridge.core.ui.actions.AbstractCreateEIPRouteDesignActionHandler` class and implement `protected String checkEventCurrentSelection(ISelection currentSelection)` and `protected List<ServiceRefWrapper> extractServiceRefs()` methods.
+Create a new Java class that extends `com.github.lbroudoux.dsl.eip.bridge.core.ui.actions.AbstractCreateEIPRouteDesignActionHandler` class and write implemntation for `protected String checkEventCurrentSelection(ISelection currentSelection)` and `protected List<ServiceRefWrapper> extractServiceRefs()` methods.
 
 The `checkEventCurrentSelection()` method is responsible for checking that current selection is correct and - if it's the case - to return the name of the EIP Route to create lately. It is always invoked first by the abstract parent class. The `extractServiceRefs()` method is responsible for computing Service References (see [Other concepts](https://github.com/lbroudoux/eip-designer/wiki/Supported-Patterns#other-concepts)) from the semantic elements. You may need to store some objects has private class attributes in your handler to easily do the references extraction.
 
